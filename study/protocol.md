@@ -1,11 +1,11 @@
-# Experimental Protocol: Usability Study of an LLM-Assisted Touch Interface for Pakistani Deaf and Hard of Hearing Urdu Speakers
+# Observational Usability Protocol: LLM-Assisted Touch Interface for Pakistani HoH Urdu Speakers
 
 ## Study overview
 
-This protocol describes a single-session usability study for a bilingual Urdu/English smart-home touch interface designed for Pakistani Deaf and Hard of Hearing (DHH) users. The aim is to observe how easily participants understand, navigate, and complete tasks using a simulated LLM-assisted assistant interface.
+This protocol describes a single-session **observational usability study** for a bilingual Urdu/English smart-home touch interface. The target sample is exclusively adults in Pakistan who self-identify as Hard of Hearing (HoH). The researcher observes how participants understand, navigate, and complete tasks using the simulated assistant. It is not a clinical study and does not assess hearing ability.
 
 - Target session length: 35–40 minutes
-- Participants: 5–8 Pakistani DHH adults who use Urdu and/or Pakistan Sign Language (PSL), with varying levels of prior technology experience
+- Participants: 5–8 Pakistani adults who self-identify as HoH and use Urdu and/or Pakistan Sign Language (PSL), with varying levels of prior technology experience. Do not enroll Deaf or hearing participants in this study sample.
 - Setting: Quiet room or lab; one researcher/facilitator; optional note-taker if available
 - Materials: consent form, demographic survey, app, observation sheet, SUS questionnaire, interview guide, recording device (optional)
 
@@ -40,7 +40,7 @@ Estimated time: 2 minutes
 1. Welcome the participant and thank them for attending.
 2. Ask them to sit comfortably in front of the device.
 3. Briefly explain that the study is about testing the usability of a smart-home touch interface, not their intelligence or ability.
-4. Confirm the participant uses the preferred communication method for the session.
+4. Confirm the participant self-identifies as HoH and their preferred communication method is available. Do not request a hearing test or medical record.
 5. Ensure the participant can see the screen clearly and has enough space to interact without pressure.
 
 Researcher script:
@@ -252,7 +252,7 @@ Estimated time: 2 minutes
 6. Select **Save and finish session** in the app, then confirm the session was saved before resetting for the next participant.
 
 Example closing script:
-> “Thank you for your time and honest feedback. Your responses will help us improve the app for Pakistani Deaf and Hard of Hearing users. We appreciate your contribution.”
+> “Thank you for your time and honest feedback. Your responses will help us improve the app for Pakistani Hard of Hearing users. We appreciate your contribution.”
 
 ---
 
@@ -269,7 +269,7 @@ During the session, record the following:
 - preference for Urdu, English, or a mixed-language interface
 - comments about privacy, accessibility, or assistive alternatives
 
-These notes should be entered into the project’s session log template to support later analysis.
+Enter these notes with `python study/observer_log.py --session data/raw/sessions/<session_id>.json`. The observer tool saves a separate `data/raw/observer_notes/<session_id>.json` file as each answer is entered. Its task prompts mirror the checklist above; the session and observer files are linked by session ID and participant code. See [DATA_WORKFLOW.md](../docs/DATA_WORKFLOW.md) for the detailed field schema and storage/retention workflow.
 
 ---
 

@@ -438,6 +438,10 @@ def _start_session(
         raise gr.Error("Enter a participant code (for example P01). Do not enter the participant's name.")
     if not consent_confirmed:
         raise gr.Error("Confirm that the participant completed the consent process before starting.")
+    if age is None or float(age) < 18:
+        raise gr.Error("This study enrolls adults aged 18 or older.")
+    if hearing_status != "Hard of Hearing (HoH) — self-identified":
+        raise gr.Error("This study currently enrolls only adults who self-identify as hard of hearing.")
     demographics = {
         "age": age if age is not None else "",
         "gender": gender or "",
@@ -679,7 +683,7 @@ def build_app():
                         age = gr.Number(label="Age / عمر", precision=0, minimum=18, maximum=120)
                     with gr.Row():
                         gender = gr.Dropdown(label="Gender / جنس", choices=["Woman", "Man", "Non-binary", "Another identity", "Prefer not to say"], value=None)
-                        hearing_status = gr.Dropdown(label="Hearing status / سماعت", choices=["Deaf", "Hard of Hearing (HoH)", "Deaf-Blind", "Another description", "Prefer not to say"], value=None)
+                        hearing_status = gr.Textbox(label="Eligibility / اہلیت", value="Hard of Hearing (HoH) — self-identified", interactive=False)
                     with gr.Row():
                         hearing_device = gr.Dropdown(label="Hearing device / سماعت کا آلہ", choices=["None", "Hearing aid", "Cochlear implant", "Other", "Prefer not to say"], value=None)
                         prior_ipa_experience = gr.Dropdown(label="Prior voice-assistant experience / سابقہ تجربہ", choices=["Yes", "No", "Not sure"], value=None)

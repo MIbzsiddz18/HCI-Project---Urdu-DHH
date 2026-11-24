@@ -27,17 +27,17 @@ Select one or write your own / ایک منتخب کریں یا اپنا جواب
 - [ ] Another identity (please specify) / کوئی اور شناخت (براہِ کرم بتائیں): __________
 - [ ] Prefer not to say / جواب دینا پسند نہیں
 
-### 3. Hearing status / سماعت کی حیثیت
+### 3. Study eligibility / مطالعے میں شمولیت
 
-**Which option best describes your hearing status? / درج ذیل میں سے کون سا اختیار آپ کی سماعت کی حیثیت کو بہتر طور پر بیان کرتا ہے؟**
+**This study is only for adults who self-identify as hard of hearing. Do you self-identify as hard of hearing and wish to continue? / یہ مطالعہ صرف ان بالغ افراد کے لیے ہے جو خود کو کم سننے والا/والی سمجھتے ہیں۔ کیا آپ خود کو کم سننے والا/والی سمجھتے ہیں اور مطالعہ جاری رکھنا چاہتے ہیں؟**
 
-Select all that apply / تمام قابلِ اطلاق اختیارات منتخب کریں:
+Select one / ایک منتخب کریں:
 
-- [ ] Deaf / بہرا یا بہری
-- [ ] Hard of Hearing (HoH) / کم سننے والا یا والی
-- [ ] Deaf-Blind / بہرا نابینا
-- [ ] Another description (please specify) / کوئی اور وضاحت (براہِ کرم بتائیں): __________
-- [ ] Prefer not to say / جواب دینا پسند نہیں
+- [ ] Yes / ہاں
+- [ ] No / نہیں (مطالعہ ختم کیا جائے گا)
+- [ ] Prefer not to say / جواب دینا پسند نہیں (مطالعہ ختم کیا جائے گا)
+
+This is self-identification; no hearing test or medical documentation is requested. / یہ خود شناخت پر مبنی ہے؛ سماعت کا ٹیسٹ یا طبی دستاویز نہیں مانگی جائے گی۔
 
 ### 4. Hearing device(s) / سماعت کے آلات
 

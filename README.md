@@ -1,10 +1,10 @@
-# Urdu LLM-Assisted Touch Interface for DHH Users
+# Urdu LLM-Assisted Touch Interface for HoH Users
 
-**A replication & cultural adaptation of DeVries et al. (CHI 2026) for Pakistani Urdu-speaking Deaf and Hard of Hearing users.**
+**A replication & cultural adaptation of DeVries et al. (CHI 2026) for Pakistani Urdu-speaking Hard of Hearing users.**
 
 ## Overview
 
-This project builds a Gradio web app that simulates a smart home assistant interface for Pakistani Urdu-speaking Deaf and Hard of Hearing (DHH) users. The app uses bilingual action buttons, Groq-generated Urdu suggestions when configured, and a simulated smart home.
+This project builds a Gradio web app that simulates a smart home assistant interface for Pakistani Urdu-speaking Hard of Hearing users. The app uses bilingual action buttons, Groq-generated Urdu suggestions when configured, and a simulated smart home.
 
 ### What This Project Is
 
@@ -13,7 +13,8 @@ This project builds a Gradio web app that simulates a smart home assistant inter
 - **Simulated smart home** — Light state, timer, calendar, weather, and recipe are tracked in-app; no real IoT hardware required.
 - **Culturally localized tasks** — Lahore weather, tea timer, biryani recipe, Fajr reminder.
 - **Bilingual questionnaires** — SUS, Adjective Scale, and NPS in Urdu + English.
-- **DHH-focused** — Recruits 5–8 DHH Urdu speakers for usability testing and interviews.
+- **HoH-only study sample** — Enrolls adults who self-identify as Hard of Hearing; Deaf and hearing participants are out of scope for this study.
+- **Observed usability sessions** — The researcher records structured behavior notes separately from the app’s interaction/session record.
 
 ### What This Project Is NOT
 
@@ -44,8 +45,19 @@ The app writes de-identified data locally under `data/raw/`:
 - `session_log.csv` — demographics, SUS item responses and score, adjective rating, NPS, interview notes, task completion rate, and mean latency.
 - `task_log.csv` — one row per planned task, including status, latency, selected action, suggestion, and model/fallback status.
 - `sessions/<session_id>.json` — full event history and all captured fields.
+- `observer_notes/<session_id>.json` — separate structured observation notes linked by session and participant code. Create or update these after the session with:
 
-These files are ignored by Git. Keep them backed up securely and do not add identifiable participant information. The app does not record audio; audio recordings, if consented to, remain managed separately by the research team.
+```powershell
+python study\observer_log.py --session data\raw\sessions\<session_id>.json
+```
+
+The observer tool asks session-level and per-task questions. Blank answers are allowed; do not enter names or other identifying details. The schema and a fictional example are in `study/observer_log.py` and `study/sample_observer_input.json`.
+
+`study/sample_session_output.json` is a synthetic example of the app’s session JSON. It is not participant data.
+
+For a detailed session checklist, storage timing, field definitions, sample JSON structure, and data handling guidance, see [docs/DATA_WORKFLOW.md](docs/DATA_WORKFLOW.md).
+
+Observer sidecars are ignored by Git. Keep all session data backed up securely and do not enter identifiable participant information. The app does not record audio; audio recordings, if consented to, remain managed separately by the research team.
 
 Run analyses after collecting data:
 

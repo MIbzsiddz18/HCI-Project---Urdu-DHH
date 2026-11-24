@@ -5,6 +5,7 @@ __pycache__/
 venv/
 data/transcripts/*
 !data/transcripts/.gitkeep
+data/raw/observer_notes/
 *.pdf
 !questionnaires/*.pdf
 !output/pdf/*.pdf

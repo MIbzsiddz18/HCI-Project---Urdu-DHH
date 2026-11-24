@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "session_id": "DEMO-SYNTH-HOH-OBS-01",
+  "participant_id": "SYNTH-HOH-DEMO-01",
+  "synthetic_demo_only": true,
+  "observer_notes_updated_at": "2026-10-21T13:25:00+00:00",
+  "session_observations": {
+    "environment": "Synthetic example: quiet room; laptop on desk; no interruptions.",
+    "communication_accommodation": "Written English task prompts; participant selected Urdu interface labels; larger text enabled by browser zoom.",
+    "first_interaction": "Read the prompt, looked across the action choices, then selected Check.",
+    "navigation_pattern": "Completed most tasks in a linear path; paused briefly on the recipe label and revisited the choices once.",
+    "language_or_label_issue": "One suggestion used wording the participant reread before selecting.",
+    "visual_access_issue": "Larger text was preferred; no contrast issue reported.",
+    "help_requests": "No task hints given; one neutral reminder that the participant could take their time.",
+    "privacy_or_trust_reaction": "Asked whether suggestions were generated online; researcher clarified the prototype may use the configured model or local fallback.",
+    "notable_quote_or_paraphrase": "Synthetic paraphrase: “Keep the confirmation wording consistent.”",
+    "observer_summary": "Synthetic example suggests consistent confirmation feedback and readable Urdu labels merit review."
+  },
+  "task_observations": {
+    "weather_lahore": {
+      "task_status_in_app": "complete",
+      "observed_at": "2026-10-21T13:15:39+00:00",
+      "noticed_prompt": "yes",
+      "first_action_seconds": 8.0,
+      "hesitation_or_backtracking": null,
+      "help_given": null,
+      "language_or_access_barrier": null,
+      "participant_strategy": "Compared the Urdu label with the task prompt, selected an action, reviewed the suggestion, then confirmed."
+    },
+    "tea_timer_5": {
+      "task_status_in_app": "complete",
+      "observed_at": "2026-10-21T13:16:30+00:00",
+      "noticed_prompt": "yes",
+      "first_action_seconds": 6.5,
+      "hesitation_or_backtracking": null,
+      "help_given": null,
+      "language_or_access_barrier": null,
+      "participant_strategy": "Compared the Urdu label with the task prompt, selected an action, reviewed the suggestion, then confirmed."
+    },
+    "light_blue": {
+      "task_status_in_app": "complete",
+      "observed_at": "2026-10-21T13:17:37+00:00",
+      "noticed_prompt": "yes",
+      "first_action_seconds": 9.8,
+      "hesitation_or_backtracking": "Brief pause before choosing the action.",
+      "help_given": null,
+      "language_or_access_barrier": null,
+      "participant_strategy": "Compared the Urdu label with the task prompt, selected an action, reviewed the suggestion, then confirmed."
+    },
+    "biryani_recipe": {
+      "task_status_in_app": "complete",
+      "observed_at": "2026-10-21T13:18:31+00:00",
+      "noticed_prompt": "yes",
+      "first_action_seconds": 7.3,
+      "hesitation_or_backtracking": "Brief pause before choosing the action.",
+      "help_given": null,
+      "language_or_access_barrier": "Reread one Urdu suggestion.",
+      "participant_strategy": "Compared the Urdu label with the task prompt, selected an action, reviewed the suggestion, then confirmed."
+    },
+    "fajr_reminder": {
+      "task_status_in_app": "complete",
+      "observed_at": "2026-10-21T13:19:41+00:00",
+      "noticed_prompt": "yes",
+      "first_action_seconds": 10.4,
+      "hesitation_or_backtracking": null,
+      "help_given": null,
+      "language_or_access_barrier": null,
+      "participant_strategy": "Compared the Urdu label with the task prompt, selected an action, reviewed the suggestion, then confirmed."
+    }
+  }
+}
