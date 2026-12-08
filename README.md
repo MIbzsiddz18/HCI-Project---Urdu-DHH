@@ -55,6 +55,8 @@ The observer tool asks session-level and per-task questions. Blank answers are a
 
 `study/sample_session_output.json` is a synthetic example of the app’s session JSON. It is not participant data.
 
+For dashboard testing with 10 fully synthetic sessions plus observer records, use [data/demo_dashboard_10/README.txt](data/demo_dashboard_10/README.txt). Keep this dataset separate from `data/raw/`.
+
 For a detailed session checklist, storage timing, field definitions, sample JSON structure, and data handling guidance, see [docs/DATA_WORKFLOW.md](docs/DATA_WORKFLOW.md).
 
 Observer sidecars are ignored by Git. Keep all session data backed up securely and do not enter identifiable participant information. The app does not record audio; audio recordings, if consented to, remain managed separately by the research team.

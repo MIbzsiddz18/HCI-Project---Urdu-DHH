@@ -120,6 +120,8 @@ Events have `timestamp`, `event`, and `details`. Event names include session/tas
 
 The example [sample session JSON](../study/sample_session_output.json) and [sample observer JSON](../study/sample_observer_input.json) are fictional, marked synthetic, and are not research results. The sample has `consent_confirmed: false` because it does not represent a real consent process.
 
+For dashboard development, [data/demo_dashboard_10/](../data/demo_dashboard_10/README.txt) contains ten linked synthetic session records, task rows, and observer sidecars. Every file carries a demo-only marker. Keep that directory separate from `data/raw/` and do not combine its rows with actual study results.
+
 ## CSV exports
 
 - `session_log.csv`: session identifiers/status/timing, demographic fields, number and rate of completed tasks, mean completed-task latency, `q1`–`q10`, computed SUS score when all items are complete, adjective/NPS scores, interview fields, and app session notes.
